@@ -15,7 +15,7 @@
 | **Languages** | Python, JavaScript (ES6+), TypeScript, C, C++ |
 | **Frontend** | React.js, HTML5, CSS3, Tailwind CSS |
 | **Backend** | Node.js, Express.js, REST APIs |
-| **AI / ML** | LLM Integration, RAG Pipelines, Agentic AI, Multi-Agent Orchestration, Prompt Engineering, Tool Use / Function Calling, Vector Embeddings, Fine-Tuning, LangChain, LlamaIndex, Semantic Search, Chain-of-Thought Reasoning |
+| **AI / ML** | LLM Integration, RAG Pipelines, Agentic AI, Multi-Agent Orchestration, loop Engineering, Prompt Engineering, Tool Use / Function Calling, Vector Embeddings, Fine-Tuning, LangChain, LlamaIndex, Semantic Search, Chain-of-Thought Reasoning |
 | **AI Platforms** | OpenAI API, Anthropic Claude API, Google AI Studio, Vertex AI, Gemini API, Hugging Face, ChromaDB, FAISS |
 | **Automation** | n8n, Zapier, Webhooks |
 | **Cloud** | Google Cloud Platform, Microsoft Azure |
