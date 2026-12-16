@@ -22,6 +22,12 @@
 |:--:|:--:|:--:|:--:|:--:|
 | <sub>total stars</sub> | <sub>public repos</sub> | <sub>products launched</sub> | <sub>git-hub.dev community</sub> | <sub>LeetCode solved</sub> |
 
+<br/>
+
+| **1,652** | **0** | **21** | **94** |
+|:--:|:--:|:--:|:--:|
+| <sub>commits (1y)</sub> | <sub>code reviews</sub> | <sub>issues</sub> | <sub>pull requests</sub> |
+
 </div>
 
 <br/>
