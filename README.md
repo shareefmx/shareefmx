@@ -24,9 +24,9 @@
 
 <br/>
 
-| **1,652** | **0** | **21** | **94** |
+| **1,799** | **0** | **217** | **254** |
 |:--:|:--:|:--:|:--:|
-| <sub>commits (1y)</sub> | <sub>code reviews</sub> | <sub>issues</sub> | <sub>pull requests</sub> |
+| <sub>commits</sub> | <sub>code reviews</sub> | <sub>issues</sub> | <sub>pull requests</sub> |
 
 </div>
 
