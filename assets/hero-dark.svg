@@ -9,21 +9,72 @@
       <stop offset="50%" stop-color="#F8FAFC" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="sweep-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#58A6FF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </radialGradient>
     <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#21262D" stroke-width="0.7" stroke-opacity="0.65"/>
     </pattern>
+    <clipPath id="divider-clip-dark">
+      <rect x="240" y="113" width="480" height="3" rx="1.5"/>
+    </clipPath>
   </defs>
 
   <rect width="960" height="200" rx="16" fill="url(#bg-dark)"/>
   <rect width="960" height="200" rx="16" fill="url(#grid-dark)"/>
+
+  <!-- Subtle breathing ambient glow -->
+  <ellipse cx="480" cy="100" rx="340" ry="90" fill="url(#glow-dark)">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="6s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- Minimal corner grid nodes -->
+  <circle cx="64" cy="32" r="2" fill="#8B949E" opacity="0.35">
+    <animate attributeName="opacity" values="0.2;0.75;0.2" dur="4.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="896" cy="32" r="2" fill="#8B949E" opacity="0.35">
+    <animate attributeName="opacity" values="0.75;0.2;0.75" dur="4.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="64" cy="160" r="2" fill="#8B949E" opacity="0.35">
+    <animate attributeName="opacity" values="0.6;0.2;0.6" dur="5.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="896" cy="160" r="2" fill="#8B949E" opacity="0.35">
+    <animate attributeName="opacity" values="0.2;0.6;0.2" dur="5.2s" repeatCount="indefinite"/>
+  </circle>
+
   <rect x="0.5" y="0.5" width="959" height="199" rx="15.5" fill="none" stroke="#30363D" stroke-width="1"/>
 
   <!-- Main Name -->
-  <text x="480" y="92" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#F0F6FC" letter-spacing="-1.2">Muhammed Shareef M</text>
+  <text x="480" y="92" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#F0F6FC" letter-spacing="-1.2" opacity="0">
+    Muhammed Shareef M
+    <animate attributeName="opacity" from="0" to="1" dur="0.7s" fill="freeze"/>
+  </text>
 
-  <!-- Subtle divider -->
+  <!-- Subtle divider + animated light sweep -->
   <rect x="240" y="114" width="480" height="1" fill="url(#accent-dark)"/>
+  <g clip-path="url(#divider-clip-dark)">
+    <rect x="120" y="113.5" width="140" height="2" fill="url(#sweep-dark)">
+      <animate attributeName="x" from="100" to="740" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Subtle flanking accent dots -->
+  <circle cx="232" cy="114.5" r="2" fill="#58A6FF" opacity="0.35">
+    <animate attributeName="opacity" values="0.25;0.9;0.25" dur="3.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="728" cy="114.5" r="2" fill="#34D399" opacity="0.35">
+    <animate attributeName="opacity" values="0.9;0.25;0.9" dur="3.6s" repeatCount="indefinite"/>
+  </circle>
 
   <!-- Subtitle -->
-  <text x="480" y="146" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#8B949E" letter-spacing="0.2">AI/ML Engineer  ·  MERN Stack Developer</text>
+  <text x="480" y="146" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#8B949E" letter-spacing="0.2" opacity="0">
+    AI/ML Engineer  ·  MERN Stack Developer
+    <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.2s" fill="freeze"/>
+  </text>
 </svg>
