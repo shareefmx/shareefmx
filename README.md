@@ -64,27 +64,27 @@ AI Minutes of Meeting (MOM) platform built for real-time clarity. Captures syste
 </tr>
 <tr>
 <td colspan="2">
-<table width="100%">
+<table>
 <tr>
-<td width="33%" valign="top">
+<td valign="top">
 
 **Prototype Repo**
 
-[Minomeet-prototype](https://github.com/shareefmx/Minomeet-prototype) — initial React, TypeScript & Node.js MOM assistant.
+[Minomeet-prototype](https://github.com/shareefmx/Minomeet-prototype) — early React, TypeScript & Node.js MOM assistant.
 
 <a href="https://github.com/shareefmx/Minomeet-prototype/stargazers"><img src="https://img.shields.io/github/stars/shareefmx/Minomeet-prototype?style=flat-square&logo=github&logoColor=0F172A&color=F8FAFC&labelColor=FFFFFF" alt="Prototype stars"></a>
 
 </td>
-<td width="33%" valign="top">
+<td valign="top">
 
 **Website Repo**
 
-[minomeet-website](https://github.com/shareefmx/minomeet-website) — product landing & release site for [minomeet.in](https://www.minomeet.in/).
+[minomeet-website](https://github.com/shareefmx/minomeet-website) — landing & release site for [minomeet.in](https://www.minomeet.in/).
 
 <a href="https://github.com/shareefmx/minomeet-website"><img src="https://img.shields.io/badge/Source%20Repo-F8FAFC?style=flat-square&logo=github&logoColor=0F172A" alt="Website repo"></a>
 
 </td>
-<td width="33%" valign="top">
+<td valign="top">
 
 **Minomeet Links**
 
