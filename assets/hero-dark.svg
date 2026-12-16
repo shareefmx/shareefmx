@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-label="Muhammed Shareef M — AI/ML Engineer, MERN Stack Developer, Intelligent Automation">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#121822"/>
+    </linearGradient>
+    <linearGradient id="accent-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F8FAFC" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#21262D" stroke-width="0.7" stroke-opacity="0.65"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="220" rx="16" fill="url(#bg-dark)"/>
+  <rect width="960" height="220" rx="16" fill="url(#grid-dark)"/>
+  <rect x="0.5" y="0.5" width="959" height="219" rx="15.5" fill="none" stroke="#30363D" stroke-width="1"/>
+
+  <!-- Subtle top status pill -->
+  <rect x="368" y="34" width="224" height="26" rx="13" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <circle cx="386" cy="47" r="3.5" fill="#34D399"/>
+  <text x="488" y="51" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#8B949E" letter-spacing="0.4">BENGALURU · OPEN TO BUILD</text>
+
+  <!-- Main Name -->
+  <text x="480" y="112" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#F0F6FC" letter-spacing="-1.2">Muhammed Shareef M</text>
+
+  <!-- Subtle divider -->
+  <rect x="240" y="132" width="480" height="1" fill="url(#accent-dark)"/>
+
+  <!-- Subtitle -->
+  <text x="480" y="164" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#8B949E" letter-spacing="0.2">AI/ML Engineer  ·  MERN Stack Developer  ·  Intelligent Automation</text>
+</svg>
