@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shareefmx/shareefmx/main/assets/hero-dark.svg?v=5">
-  <img alt="Muhammed Shareef M — AI/ML Engineer, MERN Stack Developer" src="https://raw.githubusercontent.com/shareefmx/shareefmx/main/assets/hero-light.svg?v=5" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shareefmx/shareefmx/main/assets/hero-dark.svg?v=6">
+  <img alt="Muhammed Shareef M — AI/ML Engineer, MERN Stack Developer" src="https://raw.githubusercontent.com/shareefmx/shareefmx/main/assets/hero-light.svg?v=6" width="100%">
 </picture>
 
 <p>
