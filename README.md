@@ -157,8 +157,6 @@ Production-grade multi-step automation workflows connecting Google Cloud, Micros
 | **Community** | Founder · [git-hub.dev](https://www.git-hub.dev/) *(25K+ followers, Non-profit)* |
 | **Published** | [Minomeet AI](https://www.minomeet.in/) *(MIT Open Source)* |
 
-<sub>Building open, practical AI tools and leading a 25K+ non-profit developer community from Bangalore. Always open to collaborating on real-world products.</sub>
-
 </td>
 <td width="50%" valign="top">
 
