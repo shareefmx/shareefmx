@@ -209,6 +209,13 @@ Production-grade multi-step automation workflows connecting Google Cloud, Micros
 
 <br/><br/>
 
+<p>
+  <a href="https://github.com/sponsors/shareefmx"><img src="https://img.shields.io/badge/Sponsor%20on%20GitHub-F8FAFC?style=flat-square&logo=githubsponsors&logoColor=1D4ED8" alt="Sponsor on GitHub"></a>&nbsp;
+  <a href="https://buymeacoffee.com/shareefmx"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-F8FAFC?style=flat-square&logo=buymeacoffee&logoColor=CA8A04" alt="Buy Me a Coffee"></a>
+</p>
+
+<br/>
+
 <sub><a href="https://shareefmottath.tech/">shareefmottath.tech</a> &nbsp;·&nbsp; <a href="https://www.minomeet.in/">minomeet.in</a> &nbsp;·&nbsp; <a href="https://www.git-hub.dev/">git-hub.dev</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/shareefmottath">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:shareefmottath@gmail.com">shareefmottath@gmail.com</a> &nbsp;·&nbsp; <a href="https://github.com/shareefmx?tab=repositories">All repositories</a></sub>
 
 </div>
