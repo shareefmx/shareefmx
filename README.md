@@ -7,17 +7,21 @@
 
 <p>
   <a href="https://shareefmottath.tech/"><img src="https://img.shields.io/badge/shareefmottath.tech-F8FAFC?style=flat-square&logo=safari&logoColor=0F172A" alt="Website"></a>&nbsp;
+  <a href="https://www.minomeet.in/"><img src="https://img.shields.io/badge/minomeet.in-F8FAFC?style=flat-square&logo=googlechrome&logoColor=10B981" alt="Minomeet"></a>&nbsp;
   <a href="https://www.git-hub.dev/"><img src="https://img.shields.io/badge/git--hub.dev-F8FAFC?style=flat-square&logo=github&logoColor=0F172A" alt="Non-Profit Community"></a>&nbsp;
   <a href="https://linkedin.com/in/shareefmottath"><img src="https://img.shields.io/badge/LinkedIn-F8FAFC?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"></a>&nbsp;
   <a href="https://x.com/muhd_shareef_m?s=21"><img src="https://img.shields.io/badge/X%20(Twitter)-F8FAFC?style=flat-square&logo=x&logoColor=0F172A" alt="X"></a>&nbsp;
+  <a href="https://www.instagram.com/shareef_m._"><img src="https://img.shields.io/badge/Instagram-F8FAFC?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram"></a>&nbsp;
+  <a href="https://leetcode.com/u/Muhammed_Shareef/"><img src="https://img.shields.io/badge/LeetCode-F8FAFC?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode"></a>&nbsp;
+  <a href="mailto:shareefmottath@gmail.com"><img src="https://img.shields.io/badge/Email-F8FAFC?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email"></a>&nbsp;
   <a href="https://github.com/shareefmx?tab=followers"><img src="https://img.shields.io/github/followers/shareefmx?style=flat-square&logo=github&logoColor=0F172A&label=Follow&labelColor=FFFFFF&color=F8FAFC" alt="Followers"></a>
 </p>
 
 <br/>
 
-| **25K+** | **246+** | **30+** | **IEEE** |
-|:--:|:--:|:--:|:--:|
-| <sub>git-hub.dev community</sub> | <sub>LeetCode solved</sub> | <sub>production automations</sub> | <sub>published research</sub> |
+| **98** | **40** | **5** | **25K+** | **246+** |
+|:--:|:--:|:--:|:--:|:--:|
+| <sub>total stars</sub> | <sub>public repos</sub> | <sub>products launched</sub> | <sub>git-hub.dev community</sub> | <sub>LeetCode solved</sub> |
 
 </div>
 
@@ -126,9 +130,9 @@ Production-grade multi-step automation workflows connecting Google Cloud, Micros
 | **Name** | Muhammed Shareef |
 | **Based in** | Bangalore |
 | **Community** | Founder · [git-hub.dev](https://www.git-hub.dev/) *(25K+ followers, Non-profit)* |
-| **Published** | [Minomeet AI](https://github.com/shareefmx/Minomeet) *(MIT Open Source)* |
+| **Published** | [Minomeet AI](https://www.minomeet.in/) *(MIT Open Source)* |
 
-<sub>Minomeet is published under the MIT License. Explore the source code, connect on socials, or check out our non-profit developer community at <a href="https://www.git-hub.dev/">git-hub.dev</a>.</sub>
+<sub>Building open, practical AI tools and leading a 25K+ non-profit developer community from Bangalore. Always open to collaborating on real-world products.</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -136,13 +140,14 @@ Production-grade multi-step automation workflows connecting Google Cloud, Micros
 **Connect & Explore**
 
 - **Website** — [shareefmottath.tech ↗](https://shareefmottath.tech/)
+- **Minomeet** — [minomeet.in ↗](https://www.minomeet.in/)
 - **Code** — [GitHub · shareefmx ↗](https://github.com/shareefmx)
 - **LinkedIn** — [in/shareefmottath ↗](https://linkedin.com/in/shareefmottath)
 - **Instagram** — [@shareef_m._ ↗](https://www.instagram.com/shareef_m._)
 - **X (Twitter)** — [@muhd_shareef_m ↗](https://x.com/muhd_shareef_m?s=21)
 - **Non-Profit Community** — [git-hub.dev ↗](https://www.git-hub.dev/)
 - **Community · 25K+** — [@github_dev ↗](https://www.instagram.com/github_dev/)
-- **Email** — [shareef@minomeet.in](mailto:shareef@minomeet.in)
+- **Email** — [shareefmottath@gmail.com](mailto:shareefmottath@gmail.com)
 
 </td>
 </tr>
@@ -185,6 +190,6 @@ Production-grade multi-step automation workflows connecting Google Cloud, Micros
 
 <br/><br/>
 
-<sub><a href="https://shareefmottath.tech/">shareefmottath.tech</a> &nbsp;·&nbsp; <a href="https://www.git-hub.dev/">git-hub.dev</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/shareefmottath">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:shareef@minomeet.in">shareef@minomeet.in</a> &nbsp;·&nbsp; <a href="https://github.com/shareefmx?tab=repositories">All repositories</a></sub>
+<sub><a href="https://shareefmottath.tech/">shareefmottath.tech</a> &nbsp;·&nbsp; <a href="https://www.minomeet.in/">minomeet.in</a> &nbsp;·&nbsp; <a href="https://www.git-hub.dev/">git-hub.dev</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/shareefmottath">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:shareefmottath@gmail.com">shareefmottath@gmail.com</a> &nbsp;·&nbsp; <a href="https://github.com/shareefmx?tab=repositories">All repositories</a></sub>
 
 </div>
