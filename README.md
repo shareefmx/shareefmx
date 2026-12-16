@@ -7,13 +7,12 @@
 
 <p>
   <a href="https://shareefmottath.tech/"><img src="https://img.shields.io/badge/shareefmottath.tech-F8FAFC?style=flat-square&logo=safari&logoColor=0F172A" alt="Website"></a>&nbsp;
-  <a href="https://www.minomeet.in/"><img src="https://img.shields.io/badge/minomeet.in-F8FAFC?style=flat-square&logo=googlechrome&logoColor=10B981" alt="Minomeet"></a>&nbsp;
-  <a href="https://www.git-hub.dev/"><img src="https://img.shields.io/badge/git--hub.dev-F8FAFC?style=flat-square&logo=github&logoColor=0F172A" alt="Non-Profit Community"></a>&nbsp;
   <a href="https://linkedin.com/in/shareefmottath"><img src="https://img.shields.io/badge/LinkedIn-F8FAFC?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"></a>&nbsp;
   <a href="https://x.com/muhd_shareef_m?s=21"><img src="https://img.shields.io/badge/X%20(Twitter)-F8FAFC?style=flat-square&logo=x&logoColor=0F172A" alt="X"></a>&nbsp;
   <a href="https://www.instagram.com/shareef_m._"><img src="https://img.shields.io/badge/Instagram-F8FAFC?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram"></a>&nbsp;
   <a href="https://leetcode.com/u/Muhammed_Shareef/"><img src="https://img.shields.io/badge/LeetCode-F8FAFC?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode"></a>&nbsp;
   <a href="mailto:shareefmottath@gmail.com"><img src="https://img.shields.io/badge/Email-F8FAFC?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email"></a>&nbsp;
+  <a href="mailto:shareef@minomeet.in"><img src="https://img.shields.io/badge/shareef%40minomeet.in-F8FAFC?style=flat-square&logo=maildotru&logoColor=0F172A" alt="Minomeet Email"></a>&nbsp;
   <a href="https://github.com/shareefmx?tab=followers"><img src="https://img.shields.io/github/followers/shareefmx?style=flat-square&logo=github&logoColor=0F172A&label=Follow&labelColor=FFFFFF&color=F8FAFC" alt="Followers"></a>
 </p>
 
@@ -183,7 +182,7 @@ Production-grade multi-step automation workflows connecting Google Cloud, Micros
 - **X (Twitter)** — [@muhd_shareef_m ↗](https://x.com/muhd_shareef_m?s=21)
 - **Non-Profit Community** — [git-hub.dev ↗](https://www.git-hub.dev/)
 - **Community · 25K+** — [@github_dev ↗](https://www.instagram.com/github_dev/)
-- **Email** — [shareefmottath@gmail.com](mailto:shareefmottath@gmail.com)
+- **Email** — [shareefmottath@gmail.com](mailto:shareefmottath@gmail.com) · [shareef@minomeet.in](mailto:shareef@minomeet.in)
 
 </td>
 </tr>
