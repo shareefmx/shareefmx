@@ -24,7 +24,7 @@
 
 <br/>
 
-| **1,799** | **0** | **217** | **254** |
+| **2,000+** | **20+** | **250+** | **350+** |
 |:--:|:--:|:--:|:--:|
 | <sub>commits</sub> | <sub>code reviews</sub> | <sub>issues</sub> | <sub>pull requests</sub> |
 
