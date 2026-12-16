@@ -83,7 +83,7 @@ AI Minutes of Meeting (MOM) platform built for real-time clarity. Captures syste
 <a href="https://github.com/shareefmx/Minomeet"><img src="https://img.shields.io/badge/Repo-F8FAFC?style=flat-square&logo=github&logoColor=0F172A" alt="Minomeet Repo"></a>
 <a href="https://www.minomeet.in/"><img src="https://img.shields.io/badge/Website-F8FAFC?style=flat-square&logo=safari&logoColor=10B981" alt="Minomeet Website"></a><br/>
 <a href="https://www.youtube.com/@Minomeet"><img src="https://img.shields.io/badge/YouTube-F8FAFC?style=flat-square&logo=youtube&logoColor=FF0000" alt="Minomeet YouTube"></a>
-<a href="https://www.instagram.com/shareef_m._"><img src="https://img.shields.io/badge/Instagram-F8FAFC?style=flat-square&logo=instagram&logoColor=E4405F" alt="Minomeet Instagram"></a>
+<a href="https://www.instagram.com/minomeet/"><img src="https://img.shields.io/badge/Instagram-F8FAFC?style=flat-square&logo=instagram&logoColor=E4405F" alt="Minomeet Instagram"></a>
 
 </td>
 </tr>
