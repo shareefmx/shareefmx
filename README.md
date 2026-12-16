@@ -62,6 +62,42 @@ AI Minutes of Meeting (MOM) platform built for real-time clarity. Captures syste
 
 </td>
 </tr>
+<tr>
+<td colspan="2">
+<table width="100%">
+<tr>
+<td width="33%" valign="top">
+
+**Prototype Repo**
+
+[Minomeet-prototype](https://github.com/shareefmx/Minomeet-prototype) — initial React, TypeScript & Node.js MOM assistant.
+
+<a href="https://github.com/shareefmx/Minomeet-prototype/stargazers"><img src="https://img.shields.io/github/stars/shareefmx/Minomeet-prototype?style=flat-square&logo=github&logoColor=0F172A&color=F8FAFC&labelColor=FFFFFF" alt="Prototype stars"></a>
+
+</td>
+<td width="33%" valign="top">
+
+**Website Repo**
+
+[minomeet-website](https://github.com/shareefmx/minomeet-website) — product landing & release site for [minomeet.in](https://www.minomeet.in/).
+
+<a href="https://github.com/shareefmx/minomeet-website"><img src="https://img.shields.io/badge/Source%20Repo-F8FAFC?style=flat-square&logo=github&logoColor=0F172A" alt="Website repo"></a>
+
+</td>
+<td width="33%" valign="top">
+
+**Minomeet Links**
+
+<a href="https://github.com/shareefmx/Minomeet"><img src="https://img.shields.io/badge/Repo-F8FAFC?style=flat-square&logo=github&logoColor=0F172A" alt="Minomeet Repo"></a>
+<a href="https://www.minomeet.in/"><img src="https://img.shields.io/badge/Website-F8FAFC?style=flat-square&logo=safari&logoColor=10B981" alt="Minomeet Website"></a>
+<a href="https://www.youtube.com/@Minomeet"><img src="https://img.shields.io/badge/YouTube-F8FAFC?style=flat-square&logo=youtube&logoColor=FF0000" alt="Minomeet YouTube"></a>
+<a href="https://www.instagram.com/shareef_m._"><img src="https://img.shields.io/badge/Instagram-F8FAFC?style=flat-square&logo=instagram&logoColor=E4405F" alt="Minomeet Instagram"></a>
+
+</td>
+</tr>
+</table>
+</td>
+</tr>
 </table>
 
 ## Shipped & Research
