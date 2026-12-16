@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shareefmx/shareefmx/main/assets/hero-dark.svg">
-  <img alt="Muhammed Shareef M — AI/ML Engineer, MERN Stack Developer, Intelligent Automation" src="https://raw.githubusercontent.com/shareefmx/shareefmx/main/assets/hero-light.svg" width="100%">
+  <img alt="Muhammed Shareef M — AI/ML Engineer, MERN Stack Developer" src="https://raw.githubusercontent.com/shareefmx/shareefmx/main/assets/hero-light.svg" width="100%">
 </picture>
 
 <p>
@@ -110,34 +110,6 @@ Production-grade multi-step automation workflows connecting Google Cloud, Micros
 
 <img src="https://img.shields.io/badge/30%2B%20Workflows-F8FAFC?style=flat-square&logo=n8n&logoColor=EA4B71" alt="30+ Workflows">
 <img src="https://img.shields.io/badge/MIT-F8FAFC?style=flat-square&logo=opensourceinitiative&logoColor=10B981" alt="MIT">
-
-</td>
-</tr>
-</table>
-
-## Experience & Credentials
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### GetBeds Tech
-**React & AI Agent Developer**
-
-Shipped 40+ reusable React and TypeScript components across 20+ responsive pages in ~40 days, and deployed a custom Gemini 1.5 Flash AI triage agent that reduced manual workflow handling by ~40%.
-
-<sub>`React` · `TypeScript` · `Gemini 1.5 Flash`</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### Education & Certifications
-**B.E. Information Science & Engineering** · *CGPA 8.74 / 10.0*
-
-- **Anthropic** — Claude 101 Certified *(2025)*
-- **Oracle** — [OCI AI Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=155D94266652EBE45F2917A6C1D789494855C901E09A661AA2F8DDE8C9E26A71) *(2024)*
-- **n8n** — [QS101, N8N101, N8N102, N8N103](https://learn.n8n.io/certificates/a109bb1d1a5c43438f69a40afe0068cb) *(2025)*
-- **IBM & Cisco** — [Generative & Agentic AI](https://www.credly.com/badges/a91945e7-f3cf-4202-863d-55c3a9d5e604) · [Cloud](https://www.credly.com/badges/fb6249f8-7a7d-496f-8a23-273bf7a174f8) · [Python](https://www.credly.com/badges/cd4d071d-ea47-4e3f-893e-d3424cf994af) · [Data Science](https://www.credly.com/badges/fb847627-d44f-4f07-a9e2-be02e476b3c0)
 
 </td>
 </tr>
