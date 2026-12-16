@@ -6,24 +6,24 @@
 </picture>
 
 <p>
-  <a href="https://shareef-mottath.vercel.app"><img src="https://img.shields.io/badge/shareef--mottath.vercel.app-F8FAFC?style=flat-square&logo=vercel&logoColor=0F172A" alt="Portfolio"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/shareefmottath/"><img src="https://img.shields.io/badge/LinkedIn-F8FAFC?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"></a>&nbsp;
-  <a href="https://leetcode.com/u/Muhammed_Shareef/"><img src="https://img.shields.io/badge/LeetCode-F8FAFC?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode"></a>&nbsp;
-  <a href="https://drive.google.com/file/d/1eneuROs2fUPfKQi1ItMfS3JdL_3IivnP/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-F8FAFC?style=flat-square&logo=googledrive&logoColor=2563EB" alt="Resume"></a>&nbsp;
+  <a href="https://shareefmottath.tech/"><img src="https://img.shields.io/badge/shareefmottath.tech-F8FAFC?style=flat-square&logo=safari&logoColor=0F172A" alt="Website"></a>&nbsp;
+  <a href="https://www.git-hub.dev/"><img src="https://img.shields.io/badge/git--hub.dev-F8FAFC?style=flat-square&logo=github&logoColor=0F172A" alt="Non-Profit Community"></a>&nbsp;
+  <a href="https://linkedin.com/in/shareefmottath"><img src="https://img.shields.io/badge/LinkedIn-F8FAFC?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"></a>&nbsp;
+  <a href="https://x.com/muhd_shareef_m?s=21"><img src="https://img.shields.io/badge/X%20(Twitter)-F8FAFC?style=flat-square&logo=x&logoColor=0F172A" alt="X"></a>&nbsp;
   <a href="https://github.com/shareefmx?tab=followers"><img src="https://img.shields.io/github/followers/shareefmx?style=flat-square&logo=github&logoColor=0F172A&label=Follow&labelColor=FFFFFF&color=F8FAFC" alt="Followers"></a>
 </p>
 
 <br/>
 
-| **246+** | **30+** | **40+** | **IEEE** |
+| **25K+** | **246+** | **30+** | **IEEE** |
 |:--:|:--:|:--:|:--:|
-| <sub>LeetCode solved</sub> | <sub>production automations</sub> | <sub>React components shipped</sub> | <sub>published research</sub> |
+| <sub>git-hub.dev community</sub> | <sub>LeetCode solved</sub> | <sub>production automations</sub> | <sub>published research</sub> |
 
 </div>
 
 <br/>
 
-> **System design is the programming language, AI is the compiler.** Engineering at the boundary of AI models and production code — building LLM applications, grounded RAG pipelines, and autonomous multi-step workflows that hold up in real environments.
+> **Build for real problems, ship for real people.** I'm drawn to the messy gap between an everyday frustration and a product that quietly solves it — turning chaotic meetings into clear decisions with **Minomeet**, grounding messy documents with **RAG**, and growing **git-hub.dev** into a non-profit home for builders. My aim is simple: keep crafting open, practical AI software that earns a real place in people's daily workflow.
 
 <br/>
 
@@ -46,7 +46,7 @@ AI Minutes of Meeting (MOM) platform built for real-time clarity. Captures syste
 
 <a href="https://github.com/shareefmx/Minomeet/stargazers"><img src="https://img.shields.io/github/stars/shareefmx/Minomeet?style=flat-square&logo=github&logoColor=0F172A&color=F8FAFC&labelColor=FFFFFF" alt="Minomeet stars"></a>
 <a href="https://github.com/shareefmx/Minomeet-prototype/stargazers"><img src="https://img.shields.io/github/stars/shareefmx/Minomeet-prototype?style=flat-square&logo=github&logoColor=0F172A&label=prototype&color=F8FAFC&labelColor=FFFFFF" alt="Minomeet prototype stars"></a>
-<img src="https://img.shields.io/badge/MIT-F8FAFC?style=flat-square&logo=opensourceinitiative&logoColor=10B981" alt="MIT">
+<img src="https://img.shields.io/badge/MIT%20Open%20Source-F8FAFC?style=flat-square&logo=opensourceinitiative&logoColor=10B981" alt="MIT Open Source">
 
 </td>
 <td width="290" align="center" valign="middle">
@@ -115,6 +115,39 @@ Production-grade multi-step automation workflows connecting Google Cloud, Micros
 </tr>
 </table>
 
+## Profile & Community
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+| | |
+|:--|:--|
+| **Name** | Muhammed Shareef |
+| **Based in** | Bangalore |
+| **Community** | Founder · [git-hub.dev](https://www.git-hub.dev/) *(25K+ followers, Non-profit)* |
+| **Published** | [Minomeet AI](https://github.com/shareefmx/Minomeet) *(MIT Open Source)* |
+
+<sub>Minomeet is published under the MIT License. Explore the source code, connect on socials, or check out our non-profit developer community at <a href="https://www.git-hub.dev/">git-hub.dev</a>.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**Connect & Explore**
+
+- **Website** — [shareefmottath.tech ↗](https://shareefmottath.tech/)
+- **Code** — [GitHub · shareefmx ↗](https://github.com/shareefmx)
+- **LinkedIn** — [in/shareefmottath ↗](https://linkedin.com/in/shareefmottath)
+- **Instagram** — [@shareef_m._ ↗](https://www.instagram.com/shareef_m._)
+- **X (Twitter)** — [@muhd_shareef_m ↗](https://x.com/muhd_shareef_m?s=21)
+- **Non-Profit Community** — [git-hub.dev ↗](https://www.git-hub.dev/)
+- **Community · 25K+** — [@github_dev ↗](https://www.instagram.com/github_dev/)
+- **Email** — [shareef@minomeet.in](mailto:shareef@minomeet.in)
+
+</td>
+</tr>
+</table>
+
 ## What I build with
 
 <div align="center">
@@ -148,10 +181,10 @@ Production-grade multi-step automation workflows connecting Google Cloud, Micros
 
 <div align="center">
 
-<sub>**Bengaluru, India** &nbsp;·&nbsp; Open to AI/ML & Full-Stack Engineering roles &nbsp;·&nbsp; Every project verifiable in source.</sub>
+<sub>**Bangalore, India** &nbsp;·&nbsp; Founder at <a href="https://www.git-hub.dev/">git-hub.dev</a> &nbsp;·&nbsp; Every project verifiable in source.</sub>
 
 <br/><br/>
 
-<sub><a href="https://shareef-mottath.vercel.app">shareef-mottath.vercel.app</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/shareefmottath/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:shareefmottath@gmail.com">shareefmottath@gmail.com</a> &nbsp;·&nbsp; <a href="https://github.com/shareefmx?tab=repositories">All repositories</a></sub>
+<sub><a href="https://shareefmottath.tech/">shareefmottath.tech</a> &nbsp;·&nbsp; <a href="https://www.git-hub.dev/">git-hub.dev</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/shareefmottath">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:shareef@minomeet.in">shareef@minomeet.in</a> &nbsp;·&nbsp; <a href="https://github.com/shareefmx?tab=repositories">All repositories</a></sub>
 
 </div>
