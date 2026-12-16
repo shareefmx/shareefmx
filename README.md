@@ -18,7 +18,7 @@
 
 <br/>
 
-| **98** | **40** | **5** | **25K+** | **246+** |
+| **98** | **40** | **5** | **25K+** | **300+** |
 |:--:|:--:|:--:|:--:|:--:|
 | <sub>total stars</sub> | <sub>public repos</sub> | <sub>products launched</sub> | <sub>git-hub.dev community</sub> | <sub>LeetCode solved</sub> |
 
