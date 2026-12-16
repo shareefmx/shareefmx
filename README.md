@@ -178,6 +178,18 @@ Production-grade multi-step automation workflows connecting Google Cloud, Micros
 </tr>
 </table>
 
+## GitHub Achievements
+
+<div align="center">
+
+<a href="https://github.com/shareefmx?tab=achievements"><img src="https://img.shields.io/badge/Pull%20Shark-x3-F8FAFC?style=for-the-badge&logo=github&logoColor=0F172A&labelColor=FFFFFF" alt="Pull Shark x3"></a>&nbsp;
+<a href="https://github.com/shareefmx?tab=achievements"><img src="https://img.shields.io/badge/Starstruck-F8FAFC?style=for-the-badge&logo=github&logoColor=EAB308" alt="Starstruck"></a>&nbsp;
+<a href="https://github.com/shareefmx?tab=achievements"><img src="https://img.shields.io/badge/Pair%20Extraordinaire-F8FAFC?style=for-the-badge&logo=github&logoColor=2563EB" alt="Pair Extraordinaire"></a>&nbsp;
+<a href="https://github.com/shareefmx?tab=achievements"><img src="https://img.shields.io/badge/Quickdraw-F8FAFC?style=for-the-badge&logo=github&logoColor=10B981" alt="Quickdraw"></a>&nbsp;
+<a href="https://github.com/shareefmx?tab=achievements"><img src="https://img.shields.io/badge/YOLO-F8FAFC?style=for-the-badge&logo=github&logoColor=EF4444" alt="YOLO"></a>
+
+</div>
+
 ## What I build with
 
 <div align="center">
